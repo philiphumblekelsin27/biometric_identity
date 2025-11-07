@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Face & Voice ID Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Biometric Identity Access</h1>
+
+    <div class="input-group">
+        <input id="name" placeholder="Enter Full Name"/>
+        <input id="email" type="email" placeholder="Enter Email Address"/>
+        <input id="mobile" type="tel" placeholder="Enter Mobile Number"/>
+    <select id="cameraSelect" aria-label="Select camera"></select>
+    <button id="requestPerms">Allow Camera & Microphone</button>
+    <button id="capture">Capture Face</button>
+      <button id="record">Record Voice</button>
+      <button id="register">Register</button>
+      <button id="verify">Verify</button>
+    </div>
+
+  <p id="permissionNote" style="margin-top:12px; color:#fff;">To use the camera and microphone, click "Allow Camera & Microphone" and then select the camera from the dropdown if needed.</p>
+
+    <video id="camera" autoplay></video>
+    <canvas id="snapshot" hidden></canvas>
+    <p id="status"></p>
+  </div>
+
+  <!-- Optional browser-side face detection library (works without server-side face_recognition) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

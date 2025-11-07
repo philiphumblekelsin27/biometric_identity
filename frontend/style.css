@@ -1,0 +1,80 @@
+body {
+    background: #117c07f3;
+    color: #07f107c9;
+    font-family: "Poppins", sans-serif;
+    display: -webkit-flex;
+    justify-content: fill;
+    align-items: center;
+    height: 100%;
+  }
+  
+  .container {
+    text-align: center;
+    background: #030316ef;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(63, 223, 223, 0.3);
+  }
+  
+  .name {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+  }
+
+  .camera-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    justify-content: left;
+  }
+
+  button {
+    background: #00ffc3;
+    color: #000;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  button:hover {
+    background: #00b38f;
+  }
+
+  /* Camera selector and permission button */
+  #cameraSelect {
+    padding: 8px;
+    margin: 0 8px;
+    border-radius: 5px;
+    border: 1px solid #00ffc3;
+    background: #021;
+    color: #fff;
+  }
+
+  #requestPerms {
+    background: #ffb84d;
+    color: #000;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin-right: 6px;
+    font-weight: 700;
+  }
+
+  #permissionNote {
+    font-size: 0.9rem;
+    opacity: 0.9;
+  }
+  
+  #camera {
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 2px solid #00ffc3;
+    width: 300px;
+    height: 220px;
+  }
+  
